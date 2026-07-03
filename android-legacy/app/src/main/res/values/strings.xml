@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Catálogo (XML)</string>
+    <string name="buscar">Buscar por título</string>
+    <string name="nueva_pelicula">Nueva película</string>
+    <string name="editar_pelicula">Editar película</string>
+    <string name="titulo">Título *</string>
+    <string name="director">Director</string>
+    <string name="anio">Año</string>
+    <string name="rating">Rating (0-10)</string>
+    <string name="duracion">Duración (min)</string>
+    <string name="poster_url">URL del póster</string>
+    <string name="sinopsis">Sinopsis</string>
+    <string name="genero">Género *</string>
+    <string name="guardar">Guardar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="reintentar">Reintentar</string>
+</resources>

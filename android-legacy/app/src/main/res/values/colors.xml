@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="morado">#6650A4</color>
+    <color name="morado_oscuro">#4F378B</color>
+    <color name="turquesa">#03DAC5</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="ambar">#FFB300</color>
+    <color name="gris_texto">#666666</color>
+</resources>
